@@ -1,42 +1,22 @@
 {
-  "name": "Your Name",
-  "description": "Add a short bio here, then swap these starter links for your own.",
-  "avatar": "/uploads/avatar-placeholder.svg",
+  "name": "Mustang303 Official",
+  "title": "",
+  "description": "Mustang303 hadir sebagai bagian dari ekosistem hiburan digital dengan berbagai pilihan kategori permainan berbasis teknologi internet.",
+  "avatar": "/uploads/avatar.jpg",
   "showAttribution": true,
-  "kind": "person",
-  "agentReady": true,
   "theme": {
-    "primary": "#6366F1",
-    "secondary": "#4F46E5",
+    "primary": "#001366",
+    "secondary": "#001366",
     "background": "#FFFFFF",
     "text": "#1F2937"
   },
   "links": [
     {
-      "title": "My Website",
-      "subtitle": "yourdomain.com",
-      "url": "https://example.com",
+      "title": "mustang303",
+      "subtitle": "",
+      "url": "https://www.mustang303.my",
       "icon": "globe"
-    },
-    {
-      "title": "Instagram",
-      "subtitle": "@yourhandle",
-      "url": "https://instagram.com/yourhandle",
-      "icon": "instagram"
-    },
-    {
-      "title": "YouTube",
-      "subtitle": "Your channel",
-      "url": "https://youtube.com/@yourhandle",
-      "icon": "youtube"
-    },
-    {
-      "title": "Email me",
-      "subtitle": "you@yourdomain.com",
-      "url": "mailto:you@yourdomain.com",
-      "icon": "mail"
     }
   ],
-  "metaTitle": "",
-  "metaDescription": ""
+  "realhandles": "mustang303"
 }
